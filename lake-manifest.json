@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«sheaf-robotics-entropy-theorem»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
